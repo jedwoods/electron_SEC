@@ -1,0 +1,17 @@
+{
+  "name": "electron-sec",
+  "version": "1.0.0",
+  "description": "Electron watchlist that scores stocks from live SEC EDGAR filings",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/sec.test.js"
+  },
+  "keywords": ["electron", "sec", "edgar", "stocks"],
+  "author": "Jed Woods",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^33.2.0",
+    "node-fetch": "^2.7.0"
+  }
+}
